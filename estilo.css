@@ -100,11 +100,11 @@ img {
 /* link */
 /* Cor normal do link */
 a {
-    color:#D65669;
+    color: #D65669;
     text-decoration: none;
 }
 
-/* Cor depois de clicar no link */
+/* Cor depois de visitar o link */
 a:visited {
-    color: #D757B6;
+    color: #2D6A4F;
 }
