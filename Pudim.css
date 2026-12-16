@@ -145,3 +145,27 @@ footer {
   margin-top: 3rem;
   font-size: 0.9rem;
 }
+button {
+  background-color: #b77fa3;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background-color: #a65d83;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Cor depois de clicar */
+button.clicado {
+  background-color: #594653;
+  color: #fff5f7;
+}
