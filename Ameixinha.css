@@ -140,3 +140,19 @@ footer {
   margin-top: 3rem;
   font-size: 0.9rem;
 }
+/* Links */
+a {
+  color: #8e24aa;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+/* Link depois de clicar */
+a:visited {
+  color: #ba68c8;
+}
+
+/* Link quando passar o mouse */
+a:hover {
+  color: #2e7d32;
+}
