@@ -98,7 +98,7 @@ img {
     border-radius: 10px; 
 }
 /* link */
-/* Cor normal do link */
+/* Cor normal do link (antes de clicar) */
 a {
     color: #ff4d6d;
     text-decoration: none;
@@ -106,5 +106,6 @@ a {
 
 /* Cor depois de visitar o link */
 a:visited {
-    color:#FF446A;
+    color: #2ecc71; /* Verde */
 }
+
