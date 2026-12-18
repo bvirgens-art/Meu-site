@@ -107,5 +107,5 @@ a {
 
 /* Cor depois de visitar o link */
 a:visited {
-  color: #2ecc71; /* Verde */
+  color: #2ecc71 !important;
 }
