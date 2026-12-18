@@ -75,6 +75,19 @@
   <footer>
     <p>Página dedicada à Pudim 🐱</p>
   </footer>
+<script>
+  const links = document.querySelectorAll("nav a");
 
+  links.forEach(link => {
+    link.addEventListener("click", function() {
+
+      links.forEach(item => {
+        item.classList.remove("ativo");
+      });
+
+      this.classList.add("ativo");
+    });
+  });
+</script>
 </body>
 </html>
