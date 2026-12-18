@@ -37,23 +37,30 @@ header p {
 nav {
   background-color: #b77fa3;
   text-align: center;
-  padding: 0.8rem;
+  padding: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 55px;
 }
 
 nav a {
-  color: white;
+  color: #ffffff;
   text-decoration: none;
-  margin: 0 15px;
   font-weight: bold;
-  font-size: 1.1rem;
+  font-size: 1.5rem;
   transition: color 0.3s;
 }
 
-nav a:hover {
-  color: #fff0f5;
+/* Seção selecionada */
+nav a.ativo {
+  color: #594653;
+  border-bottom: 3px solid #fff0f5;
+  padding-bottom: 5px;
 }
 
-nav a:visited {
+/* Efeito ao passar o mouse */
+nav a:hover {
   color: #fce4ec;
 }
 
