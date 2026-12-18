@@ -9,6 +9,30 @@
 </head>
 <body>
 
+<script>
+  const links = document.querySelectorAll("nav a");
+
+  function atualizarMenu() {
+    links.forEach(link => {
+      link.classList.remove("ativo");
+
+      if (link.hash === location.hash) {
+        link.classList.add("ativo");
+      }
+    });
+  }
+
+  links.forEach(link => {
+    link.addEventListener("click", () => {
+      setTimeout(atualizarMenu, 0);
+    });
+  });
+
+  window.addEventListener("hashchange", atualizarMenu);
+
+  atualizarMenu();
+</script>
+  
   <header>
     <h1>💚 Rocambole 💚</h1>
     <p>Conheça tudo sobre o cachorrinho mais divertido de Tutti-Frutti</p>
