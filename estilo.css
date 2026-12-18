@@ -99,13 +99,18 @@ img {
 }
 
 /* link */
-/* Cor normal do link (antes de clicar) */
-a {
-  color: #ff4d6d;
-  text-decoration: none;
+/* Links que ainda não foram visitados */
+a:link {
+    color: #ff4d6d;
+    text-decoration: none;
 }
 
-/* Cor depois de visitar o link */
+/* Links que já foram visitados */
 a:visited {
-  color: #2ecc71 !important;
+    color: #2d6a4f;
+}
+
+/* Efeito ao passar o mouse */
+a:hover {
+    text-decoration: underline;
 }
